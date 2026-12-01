@@ -1,0 +1,34 @@
+# Временные файлы и артефакты
+temp/
+_shots*/
+_m*/
+_desk/
+_final/
+*.log
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel/
+
+# Редакторы
+.vscode/
+.idea/
+_q*/
+_b*/
+_c*/
+_d*/
+_a*/

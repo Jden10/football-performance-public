@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Варианты дизайна</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #e9ebe8; }
+  body { display: flex; gap: 24px; padding: 24px; justify-content: center; align-items: flex-start; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+
+  .phone { width: 390px; height: 844px; border-radius: 28px; overflow: hidden; position: relative; flex: 0 0 390px; }
+  body[data-v="a"] .phone:not(.v-a), body[data-v="b"] .phone:not(.v-b),
+  body[data-v="c"] .phone:not(.v-c), body[data-v="d"] .phone:not(.v-d),
+  body[data-v="e"] .phone:not(.v-e), body[data-v="f"] .phone:not(.v-f),
+  body[data-v="g"] .phone:not(.v-g) { display: none; }
+
+  .status { height: 26px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; font-size: 11px; opacity: .6; }
+
+  .screen { height: calc(100% - 26px); display: flex; flex-direction: column; }
+  .head { padding: 10px 18px 12px; }
+  .kicker { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; opacity: .55; margin-bottom: 6px; }
+  .title { font-size: 26px; line-height: 1.1; letter-spacing: -.02em; }
+  .meta { font-size: 12px; opacity: .55; margin-top: 4px; }
+  .body { flex: 1; overflow: hidden; padding: 0 14px; }
+  .test { padding: 12px 14px; margin-bottom: 8px; }
+  .test .lbl { font-size: 9px; letter-spacing: .1em; text-transform: uppercase; opacity: .6; }
+  .test .nm { font-size: 15px; font-weight: 700; margin: 3px 0 2px; }
+  .test .hint { font-size: 12px; opacity: .6; }
+
+  .sec { font-size: 9px; letter-spacing: .12em; text-transform: uppercase; opacity: .5; margin: 14px 4px 6px; }
+  .row { display: flex; align-items: center; gap: 10px; padding: 11px 12px; margin-bottom: 6px; }
+  .row > div:first-of-type { flex: 1; min-width: 0; }
+  .row .n { flex: 1; font-size: 14px; }
+  .row .d { font-size: 11px; opacity: .55; margin-top: 2px; }
+  .row .w { font-size: 13px; font-weight: 700; white-space: nowrap; margin-left: auto; text-align: right; }
+  .pause { text-align: center; font-size: 10px; opacity: .4; padding: 6px 0; }
+
+  .tabs { display: flex; padding: 8px 0 14px; }
+  .tabs div { flex: 1; text-align: center; font-size: 9px; opacity: .45; }
+  .tabs div.on { opacity: 1; }
+  .tabs .ic { display: block; font-size: 14px; margin-bottom: 2px; }
+
+  /* ---- A. Performance Dark ---- */
+  .v-a { background: #0b0c0b; color: #f2f5f1; }
+  .v-a .status { color: #f2f5f1; }
+  .v-a .kicker { color: #c8f53c; opacity: .9; }
+  .v-a .title { font-weight: 800; text-transform: uppercase; letter-spacing: .01em; }
+  .v-a .meta { color: #8c968f; }
+  .v-a .test { background: #141715; border: 1px solid #222724; border-left: 2px solid #c8f53c; }
+  .v-a .row { background: #131615; border: 1px solid #1e2321; border-radius: 10px; }
+  .v-a .row .w { font-family: ui-monospace, Menlo, Consolas, monospace; color: #c8f53c; font-size: 12px; }
+  .v-a .row .d { color: #7c877f; }
+  .v-a .sec { color: #6f7a72; }
+  .v-a .tabs { border-top: 1px solid #1d211f; color: #8c968f; }
+  .v-a .tabs .on { color: #c8f53c; }
+
+  /* ---- B. Club Editorial ---- */
+  .v-b { background: #f3efe6; color: #1c2a24; }
+  .v-b .status { color: #1c2a24; }
+  .v-b .kicker { color: #99774a; }
+  .v-b .title { font-family: Georgia, "Times New Roman", serif; font-weight: 400; font-size: 30px; }
+  .v-b .meta { color: #7d877f; }
+  .v-b .test { background: #fbf8f1; border: 1px solid #ddd6c7; border-radius: 4px; }
+  .v-b .row { background: #fbf8f1; border: 1px solid #e2dbcd; border-radius: 4px; }
+  .v-b .row .w { font-family: Georgia, serif; font-size: 14px; color: #14342b; }
+  .v-b .row .d { color: #7d877f; }
+  .v-b .sec { color: #8d8574; }
+  .v-b .pause { color: #a49a86; }
+  .v-b .tabs { border-top: 1px solid #ddd6c7; color: #8d8574; }
+  .v-b .tabs .on { color: #14342b; }
+
+  /* ---- C. Data Calm ---- */
+  .v-c { background: #f5f7fa; color: #111827; }
+  .v-c .status { color: #111827; }
+  .v-c .kicker { color: #2563eb; }
+  .v-c .title { font-weight: 700; }
+  .v-c .meta { color: #6b7280; }
+  .v-c .test { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; box-shadow: 0 1px 3px rgba(16,24,40,.06); }
+  .v-c .row { background: #fff; border: 1px solid #e5e7eb; border-radius: 14px; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
+  .v-c .row .w { color: #111827; }
+  .v-c .row .d { color: #6b7280; }
+  .v-c .sec { color: #9ca3af; }
+  .v-c .tabs { border-top: 1px solid #e5e7eb; color: #9ca3af; background: #fff; }
+  .v-c .tabs .on { color: #2563eb; }
+
+  /* ---- E. Bevel-like: soft rings ---- */
+  .v-e { background: #f7f6f3; color: #1b1d1c; }
+  .v-e .status { color: #1b1d1c; }
+  .v-e .head { padding-top: 6px; }
+  .v-e .kicker { color: #8a908b; letter-spacing: .14em; }
+  .v-e .title { font-weight: 600; font-size: 27px; letter-spacing: -.03em; }
+  .v-e .meta { color: #8a908b; }
+  .v-e .ring { display: flex; align-items: center; gap: 14px; margin: 8px 18px 12px; }
+  .v-e .ring svg { flex: 0 0 auto; }
+  .v-e .ring .rt { font-size: 12px; color: #8a908b; line-height: 1.4; }
+  .v-e .ring .rt b { display: block; font-size: 15px; color: #1b1d1c; font-weight: 600; }
+  .v-e .test { background: #fff; border-radius: 22px; box-shadow: 0 1px 2px rgba(20,30,25,.04), 0 10px 24px rgba(20,30,25,.05); }
+  .v-e .test .lbl { color: #9aa19c; }
+  .v-e .row { background: #fff; border-radius: 20px; box-shadow: 0 1px 2px rgba(20,30,25,.04), 0 8px 20px rgba(20,30,25,.04); padding: 14px 16px; }
+  .v-e .row .n { font-weight: 500; }
+  .v-e .row .d { color: #9aa19c; }
+  .v-e .row .w { font-size: 19px; font-weight: 500; letter-spacing: -.02em; }
+  .v-e .sec { color: #a8aea9; }
+  .v-e .pause { color: #b3b8b4; }
+  .v-e .tabs { border-top: 1px solid #eceae6; color: #a8aea9; background: rgba(247,246,243,.9); }
+  .v-e .tabs .on { color: #1b1d1c; }
+  .v-e .dot { display: block; width: 18px; height: 3px; border-radius: 2px; background: currentColor; margin: 0 auto 5px; opacity: .5; }
+  .v-e .tabs .on .dot { opacity: 1; }
+
+  /* ---- F. Aurora glass ---- */
+  .v-f {
+    background:
+      radial-gradient(120% 80% at 15% 0%, #d9f2e4 0%, rgba(217,242,228,0) 60%),
+      radial-gradient(100% 70% at 90% 10%, #dfe4fb 0%, rgba(223,228,251,0) 55%),
+      radial-gradient(90% 60% at 50% 100%, #fbe9dc 0%, rgba(251,233,220,0) 60%),
+      #f4f6f5;
+    color: #17211c;
+  }
+  .v-f .status { color: #17211c; }
+  .v-f .kicker { color: #4f6b5c; }
+  .v-f .title { font-weight: 650; letter-spacing: -.025em; }
+  .v-f .meta { color: #5f7168; }
+  .v-f .test, .v-f .row {
+    background: rgba(255,255,255,.62);
+    border: 1px solid rgba(255,255,255,.8);
+    border-radius: 20px;
+    box-shadow: 0 6px 20px rgba(30,50,40,.07);
+    backdrop-filter: blur(14px);
+  }
+  .v-f .row .d { color: #6b7d73; }
+  .v-f .row .w { font-weight: 650; }
+  .v-f .sec { color: #6b7d73; }
+  .v-f .tabs {
+    background: rgba(255,255,255,.55);
+    border-top: 1px solid rgba(255,255,255,.8);
+    backdrop-filter: blur(14px);
+    color: #6b7d73;
+  }
+  .v-f .tabs .on { color: #0f6b3f; }
+
+  /* ---- G. Monochrome ---- */
+  .v-g { background: #ffffff; color: #0a0a0a; }
+  .v-g .status { color: #0a0a0a; }
+  .v-g .kicker { color: #8c8c8c; letter-spacing: .16em; }
+  .v-g .title { font-weight: 300; font-size: 34px; letter-spacing: -.04em; }
+  .v-g .meta { color: #8c8c8c; }
+  .v-g .test { border: 0; border-top: 1px solid #0a0a0a; border-bottom: 1px solid #e6e6e6; padding: 14px 0; border-radius: 0; margin-bottom: 4px; }
+  .v-g .test .lbl { color: #8c8c8c; }
+  .v-g .row { border: 0; border-bottom: 1px solid #e6e6e6; border-radius: 0; padding: 13px 2px; }
+  .v-g .row .n { font-weight: 400; font-size: 15px; }
+  .v-g .row .d { color: #8c8c8c; }
+  .v-g .row .w { font-weight: 500; font-variant-numeric: tabular-nums; }
+  .v-g .sec { color: #8c8c8c; }
+  .v-g .pause { color: #b3b3b3; }
+  .v-g .tabs { border-top: 1px solid #0a0a0a; color: #8c8c8c; }
+  .v-g .tabs .on { color: #0a0a0a; }
+
+  /* ---- D. Brutalist ---- */  .v-d { background: #ffffff; color: #0a0a0a; }
+  .v-d .status { color: #0a0a0a; }
+  .v-d .kicker { color: #0a0a0a; background: #ffe14d; display: inline-block; padding: 2px 6px; }
+  .v-d .title { font-weight: 800; text-transform: uppercase; letter-spacing: -.01em; }
+  .v-d .meta { color: #0a0a0a; opacity: .6; }
+  .v-d .test { background: #ffe14d; border: 2px solid #0a0a0a; box-shadow: 5px 5px 0 #0a0a0a; margin-bottom: 14px; }
+  .v-d .row { background: #fff; border: 2px solid #0a0a0a; box-shadow: 4px 4px 0 #0a0a0a; border-radius: 0; }
+  .v-d .row .w { font-weight: 800; }
+  .v-d .row .d { opacity: .6; }
+  .v-d .sec { color: #0a0a0a; opacity: .5; }
+  .v-d .tabs { border-top: 2px solid #0a0a0a; color: #0a0a0a; }
+  .v-d .tabs .on { background: #ffe14d; }
+</style>
+</head>
+<body data-v="a">
+
+  <div class="phone v-a">
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="screen">
+      <div class="head">
+        <div class="kicker">Неделя 2 · понедельник</div>
+        <div class="title">Сила ног</div>
+        <div class="meta">зал · 70–80 мин</div>
+      </div>
+      <div class="body">
+        <div class="test">
+          <div class="lbl">Тест недели</div>
+          <div class="nm">Прыжок вверх</div>
+          <div class="hint">3 попытки, лучшая</div>
+        </div>
+        <div class="sec">Основное</div>
+        <div class="row"><div><div class="n">Присед со штангой</div><div class="d">4×5 · между 3 мин</div></div><div class="w">85 кг</div></div>
+        <div class="row"><div><div class="n">Прыжок вверх</div><div class="d">3×5 · контраст</div></div><div class="w">свой</div></div>
+        <div class="row"><div><div class="n">Румынская тяга</div><div class="d">3×6–8 · между 2 мин</div></div><div class="w">72,5</div></div>
+        <div class="pause">пауза 2 мин</div>
+        <div class="sec">Защита</div>
+        <div class="row"><div><div class="n">Сгибание ног с партнёром</div><div class="d">3×5–6</div></div><div class="w">свой</div></div>
+      </div>
+      <div class="tabs"><div><span class="ic">◉</span>Инфо</div><div class="on"><span class="ic">▤</span>Программа</div><div><span class="ic">◎</span>Упражнения</div><div><span class="ic">◫</span>Наука</div></div>
+    </div>
+  </div>
+
+  <div class="phone v-b">
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="screen">
+      <div class="head">
+        <div class="kicker">Неделя 2 · понедельник</div>
+        <div class="title">Сила ног</div>
+        <div class="meta">зал · 70–80 мин</div>
+      </div>
+      <div class="body">
+        <div class="test">
+          <div class="lbl">Тест недели</div>
+          <div class="nm">Прыжок вверх</div>
+          <div class="hint">3 попытки, лучшая</div>
+        </div>
+        <div class="sec">Основное</div>
+        <div class="row"><div><div class="n">Присед со штангой</div><div class="d">4×5 · между 3 мин</div></div><div class="w">85 кг</div></div>
+        <div class="row"><div><div class="n">Прыжок вверх</div><div class="d">3×5 · контраст</div></div><div class="w">свой</div></div>
+        <div class="row"><div><div class="n">Румынская тяга</div><div class="d">3×6–8 · между 2 мин</div></div><div class="w">72,5</div></div>
+        <div class="pause">пауза 2 мин</div>
+        <div class="sec">Защита</div>
+        <div class="row"><div><div class="n">Сгибание ног с партнёром</div><div class="d">3×5–6</div></div><div class="w">свой</div></div>
+      </div>
+      <div class="tabs"><div><span class="ic">◉</span>Инфо</div><div class="on"><span class="ic">▤</span>Программа</div><div><span class="ic">◎</span>Упражнения</div><div><span class="ic">◫</span>Наука</div></div>
+    </div>
+  </div>
+
+  <div class="phone v-c">
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="screen">
+      <div class="head">
+        <div class="kicker">Неделя 2 · понедельник</div>
+        <div class="title">Сила ног</div>
+        <div class="meta">зал · 70–80 мин</div>
+      </div>
+      <div class="body">
+        <div class="test">
+          <div class="lbl">Тест недели</div>
+          <div class="nm">Прыжок вверх</div>
+          <div class="hint">3 попытки, лучшая</div>
+        </div>
+        <div class="sec">Основное</div>
+        <div class="row"><div><div class="n">Присед со штангой</div><div class="d">4×5 · между 3 мин</div></div><div class="w">85 кг</div></div>
+        <div class="row"><div><div class="n">Прыжок вверх</div><div class="d">3×5 · контраст</div></div><div class="w">свой</div></div>
+        <div class="row"><div><div class="n">Румынская тяга</div><div class="d">3×6–8 · между 2 мин</div></div><div class="w">72,5</div></div>
+        <div class="pause">пауза 2 мин</div>
+        <div class="sec">Защита</div>
+        <div class="row"><div><div class="n">Сгибание ног с партнёром</div><div class="d">3×5–6</div></div><div class="w">свой</div></div>
+      </div>
+      <div class="tabs"><div><span class="ic">◉</span>Инфо</div><div class="on"><span class="ic">▤</span>Программа</div><div><span class="ic">◎</span>Упражнения</div><div><span class="ic">◫</span>Наука</div></div>
+    </div>
+  </div>
+
+  <div class="phone v-d">
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="screen">
+      <div class="head">
+        <div class="kicker">Неделя 2 · понедельник</div>
+        <div class="title">Сила ног</div>
+        <div class="meta">зал · 70–80 мин</div>
+      </div>
+      <div class="body">
+        <div class="test">
+          <div class="lbl">Тест недели</div>
+          <div class="nm">Прыжок вверх</div>
+          <div class="hint">3 попытки, лучшая</div>
+        </div>
+        <div class="sec">Основное</div>
+        <div class="row"><div><div class="n">Присед со штангой</div><div class="d">4×5 · между 3 мин</div></div><div class="w">85 кг</div></div>
+        <div class="row"><div><div class="n">Прыжок вверх</div><div class="d">3×5 · контраст</div></div><div class="w">свой</div></div>
+        <div class="row"><div><div class="n">Румынская тяга</div><div class="d">3×6–8 · между 2 мин</div></div><div class="w">72,5</div></div>
+        <div class="pause">пауза 2 мин</div>
+        <div class="sec">Защита</div>
+        <div class="row"><div><div class="n">Сгибание ног с партнёром</div><div class="d">3×5–6</div></div><div class="w">свой</div></div>
+      </div>
+      <div class="tabs"><div><span class="ic">◉</span>Инфо</div><div class="on"><span class="ic">▤</span>Программа</div><div><span class="ic">◎</span>Упражнения</div><div><span class="ic">◫</span>Наука</div></div>
+    </div>
+  </div>
+
+  <div class="phone v-e">
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="screen">
+      <div class="head">
+        <div class="kicker">Неделя 2 · понедельник</div>
+        <div class="title">Сила ног</div>
+        <div class="meta">зал · 70–80 мин</div>
+      </div>
+      <div class="ring">
+        <svg width="58" height="58" viewBox="0 0 58 58" aria-hidden="true">
+          <circle cx="29" cy="29" r="24" fill="none" stroke="#e9e7e2" stroke-width="5"/>
+          <circle cx="29" cy="29" r="24" fill="none" stroke="#7bc9a6" stroke-width="5"
+                  stroke-linecap="round" stroke-dasharray="50.3 150.8" transform="rotate(-90 29 29)"/>
+        </svg>
+        <div class="rt"><b>2 из 6 недель</b>силовой блок</div>
+      </div>
+      <div class="body">
+        <div class="test">
+          <div class="lbl">Тест недели</div>
+          <div class="nm">Прыжок вверх</div>
+          <div class="hint">3 попытки, лучшая</div>
+        </div>
+        <div class="sec">Основное</div>
+        <div class="row"><div><div class="n">Присед со штангой</div><div class="d">4×5 · между 3 мин</div></div><div class="w">85 кг</div></div>
+        <div class="row"><div><div class="n">Прыжок вверх</div><div class="d">3×5 · контраст</div></div><div class="w">свой</div></div>
+        <div class="row"><div><div class="n">Румынская тяга</div><div class="d">3×6–8 · между 2 мин</div></div><div class="w">72,5</div></div>
+        <div class="pause">пауза 2 мин</div>
+        <div class="sec">Защита</div>
+        <div class="row"><div><div class="n">Сгибание ног с партнёром</div><div class="d">3×5–6</div></div><div class="w">свой</div></div>
+      </div>
+      <div class="tabs"><div><span class="dot"></span>Инфо</div><div class="on"><span class="dot"></span>Программа</div><div><span class="dot"></span>Упражнения</div><div><span class="dot"></span>Наука</div></div>
+    </div>
+  </div>
+
+  <div class="phone v-f">
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="screen">
+      <div class="head">
+        <div class="kicker">Неделя 2 · понедельник</div>
+        <div class="title">Сила ног</div>
+        <div class="meta">зал · 70–80 мин</div>
+      </div>
+      <div class="body">
+        <div class="test">
+          <div class="lbl">Тест недели</div>
+          <div class="nm">Прыжок вверх</div>
+          <div class="hint">3 попытки, лучшая</div>
+        </div>
+        <div class="sec">Основное</div>
+        <div class="row"><div><div class="n">Присед со штангой</div><div class="d">4×5 · между 3 мин</div></div><div class="w">85 кг</div></div>
+        <div class="row"><div><div class="n">Прыжок вверх</div><div class="d">3×5 · контраст</div></div><div class="w">свой</div></div>
+        <div class="row"><div><div class="n">Румынская тяга</div><div class="d">3×6–8 · между 2 мин</div></div><div class="w">72,5</div></div>
+        <div class="pause">пауза 2 мин</div>
+        <div class="sec">Защита</div>
+        <div class="row"><div><div class="n">Сгибание ног с партнёром</div><div class="d">3×5–6</div></div><div class="w">свой</div></div>
+      </div>
+      <div class="tabs"><div><span class="ic">◉</span>Инфо</div><div class="on"><span class="ic">▤</span>Программа</div><div><span class="ic">◎</span>Упражнения</div><div><span class="ic">◫</span>Наука</div></div>
+    </div>
+  </div>
+
+  <div class="phone v-g">
+    <div class="status"><span>9:41</span><span>●●●</span></div>
+    <div class="screen">
+      <div class="head">
+        <div class="kicker">Неделя 2 · понедельник</div>
+        <div class="title">Сила ног</div>
+        <div class="meta">зал · 70–80 мин</div>
+      </div>
+      <div class="body">
+        <div class="test">
+          <div class="lbl">Тест недели</div>
+          <div class="nm">Прыжок вверх</div>
+          <div class="hint">3 попытки, лучшая</div>
+        </div>
+        <div class="sec">Основное</div>
+        <div class="row"><div><div class="n">Присед со штангой</div><div class="d">4×5 · между 3 мин</div></div><div class="w">85 кг</div></div>
+        <div class="row"><div><div class="n">Прыжок вверх</div><div class="d">3×5 · контраст</div></div><div class="w">свой</div></div>
+        <div class="row"><div><div class="n">Румынская тяга</div><div class="d">3×6–8 · между 2 мин</div></div><div class="w">72,5</div></div>
+        <div class="pause">пауза 2 мин</div>
+        <div class="sec">Защита</div>
+        <div class="row"><div><div class="n">Сгибание ног с партнёром</div><div class="d">3×5–6</div></div><div class="w">свой</div></div>
+      </div>
+      <div class="tabs"><div><span class="ic">◉</span>Инфо</div><div class="on"><span class="ic">▤</span>Программа</div><div><span class="ic">◎</span>Упражнения</div><div><span class="ic">◫</span>Наука</div></div>
+    </div>
+  </div>
+
+<script>
+  var v = (location.hash || "#a").slice(1);
+  if (["a","b","c","d","e","f","g","all"].indexOf(v) < 0) v = "a";
+  document.body.dataset.v = v;</script>
+</body>
+</html>

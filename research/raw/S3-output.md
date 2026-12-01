@@ -1,0 +1,93 @@
+# S3. Сила, периодизация короткого блока, поддерживающий объём верха
+
+## Метод
+
+- Основной источник: `research/raw/corpus-Q3.md` (146 записей Europe PMC с абстрактами).
+- Дополнительный поиск (5 источников, лимит задания): Comfort 2014, Keiner 2022, Styles 2016,
+  Spiering 2021, Bosquet 2013 — найдены через Europe PMC по запросам «relative strength + soccer +
+  sprint», «minimal dose maintenance», «training cessation muscular performance».
+- Цитаты — точные фрагменты абстрактов. Нормализация только типографская: удалены HTML-теги
+  (`<i>`, `<sup>`), восстановлены символы `≥`, `±`, `−`, `·`, `–`, которые в файле корпуса
+  искажены ошибкой кодировки. Слова и числа не менялись.
+- Конкретные упражнения и веса не назначаются: в колонке `dose` — только параметры протоколов
+  из исследований.
+
+## 1. Краткая сводка
+
+**Что известно достаточно уверенно**
+
+- Относительная сила (присед/масса тела) связана со спринтом на 20 м сильнее, чем абсолютная
+  (Comfort 2014); в большой выборке элитных юных футболистов (n = 492) относительная сила приседа
+  объясняет 45–53% дисперсии прыжка и спринта, но связь слабеет на крайних уровнях силы
+  (Keiner 2022). Пороговых значений для футбола в корпусе нет — только уровни-диапазоны.
+- Одного короткого блока 6 недель по 2 сессии в неделю при 85–90% 1RM достаточно, чтобы поднять
+  присед и улучшить спринт 5–20 м у молодых профессионалов (Styles 2016). В обзоре элитных
+  спортсменов рост силы и мощности даёт нагрузка ≥75% 1RM в рамках 5–18 недель (Q3-30).
+- Частота: 2 силовые сессии в неделю в течение сезона превосходят 1 сессию по силе, спринту
+  10/30 м и тяжести неконтактных травм у юных футболистов (Q3-62).
+- Совмещение со скоростью: спринт-интервалы + силовая работа не ухудшают силу, прыжок и спринт,
+  но повышают VO2max (Q3-42, метаанализ 9 RCT). В командных видах рекомендуется ставить силу до
+  выносливости или разносить сессии минимум на 6 ч (Q3-51).
+- Порядок «сила → прыжок» и «прыжок → сила» внутри 8-недельного блока при равном объёме и
+  интенсивности даёт сходный результат (Q3-22).
+- Подводка работает и очень короткая: 3-дневный step taper со снижением длительности на 50% при
+  сохранении интенсивности и частоты улучшает прыжок и повторный спринт у профессионалов (Q3-98);
+  в метаанализе командных видов taper умеренно улучшает мощность, COD, RSA и VO2max (Q3-102).
+- Детренированность: метаанализ 103 исследований показывает падение всех компонентов силы с
+  зависимостью «доза–ответ» от длительности перерыва (Bosquet 2013).
+- Поддержание: 1 сессия в неделю по 1 подходу на упражнение при сохранении интенсивности
+  удерживает силу и массу до 32 недель у молодых (Spiering 2021).
+
+**Где противоречия**
+
+1. *Падает ли скорость за 2 недели простоя.* У элитных пауэрлифтеров 14 дней без тренировок
+   снизили спринт и RFD, но не толщину мышц (Q3-120). У элитных баскетболистов U18 те же 14 дней
+   не изменили IMTP и 20-м спринт: «Despite 14 days of detraining, IMTP and sprint performance
+   remained stable, while some braking and propulsive metrics of CMJ demonstrated significant
+   positive adaptations» (Nieto-Acevedo 2025, DOI 10.1519/JSC.0000000000005208, PMID 40845251).
+   Вывод: сроки потери скорости не определены, зависят от популяции и исходного уровня.
+2. *Относительная или абсолютная сила.* Q3-13 (юные регбисты) находит более сильные корреляции
+   относительной силы со скоростью спринта, чем абсолютной; в волейбольном препринте (Q3-04)
+   относительная сила не коррелировала с высотой прыжка, а порог насыщения указан как
+   «>2.1 kg·kg⁻¹». В футбольной выборке 492 человек ни один игрок не достиг >2.0 (Keiner 2022) —
+   то есть «порог» проверить не удалось.
+3. *Интерференция.* Метаанализ Q3-42 не находит вреда от спринт-интервалов, а обзор Q3-51
+   указывает, что интерференция проявляется прежде всего в скоростно-силовых качествах при
+   больших объёмах выносливости и у спортсменов высокого уровня.
+
+**Где данных нет**
+
+- Пороговые значения относительной силы для спринта/COD именно у взрослых футболистов.
+- Периодизация блока 4–8 недель «накопление → мощность» в футболе: отдельного сравнения
+  последовательности мезоциклов в корпусе нет (есть только порядок упражнений внутри сессии).
+- Детренированность силы/скорости у футболистов (все найденные работы — другие виды спорта).
+- Минимальный объём поддержания массы тела в подходах в неделю у тренированных атлетов: есть
+  только общие данные (1 подход × 1 сессия) и данные по сгибателям локтя.
+- Верх тела при приоритете скорости: поддерживающий объём для жимовых движений отдельно не изучен;
+  ближайшие данные — Q3-136 (сгибатели локтя) и Q3-42 (сила верха не страдает от спринт-интервалов).
+- Односторонние упражнения в футболе: только пилотный RCT на баскетболистах (Q3-32).
+
+## 2. Таблица доказательств
+
+| claim | authors/year | quote | design | population | n | dose | outcome | effect | limitations | transfer | confidence | doi/pmid |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Относительная сила приседа сильнее связана со спринтом на 20 м, чем абсолютная | Comfort P, Stewart A, Bloom L, Clarkson B / 2014 | "Absolute strength showed the strongest correlations with 5-m sprint times (r = -0.596, p < 0.001, power = 0.99), SJ height (r = 0.762, p < 0.001, power = 1.00), and CMJ height (r = 0.760, p < 0.001, power = 1.00), whereas relative strength demonstrated the strongest correlation with 20-m sprint times (r = -0.672, p < 0.001, power = 0.99)." | cross-sectional | тренированные юные футболисты, 17,2 года | 34 | — (тестирование) | 20-м спринт, SJ, CMJ, расчётный 1RM приседа | r = −0,672 для относительной силы и 20 м; r = −0,596 для абсолютной и 5 м | поперечный срез, 1RM расчётный, юноши | B | low | 10.1519/JSC.0b013e318291b8c7 / PMID 23542878 |
+| Относительная сила приседа объясняет 45–53% дисперсии прыжка и спринта; связь слабеет на крайних уровнях силы | Keiner M, Brauner T, Kadlubowski B, Sander A, Wirth K / 2022 | "The results of this study show that REL SQ explains 45−53% (r = \|0.67−0.73\|) of the variance of SJ, CMJ, and LS for the total sample. Strength levels 2−4 showed similar coefficients of correlation in jumping performance (r = \|0.42−0.55\|) and strength levels 2 and 3 in sprint performance (r = \|0.41\|)." | cross-sectional | элитные юные футболисты | 492 | уровни относительной силы приседа 0–2,0+ | 30-м спринт, SJ, CMJ | r = 0,67–0,73 (вся выборка); r ≈ 0,41 для спринта на уровнях 0,5–1,5 | поперечный срез, нет игроков выше 2,0 | B | low | 10.3390/ijerph19105835 / PMID 35627371 |
+| 6 недель по 2 сессии в неделю при 85–90% 1RM повышают присед и улучшают спринт 5–20 м в профессиональном футболе | Styles WJ, Matthews MJ, Comfort P / 2016 | "Professional soccer players (n = 17, age = 18.3 ± 1.2 years, height = 1.79 ± 0.06 m, body mass [BM] = 75.5 ± 6.1 kg) completed 1 repetition maximum (1RM) back squat and sprint tests (5, 10, and 20 m) before and after a 6-week (×2 week) in-season strength training (85-90% 1RM) intervention." ... "1RM/BM before: 1.66 ± 0.24 kg·kg, after = 1.96 ± 0.29 kg·kg, p ≤ 0.001, Cohen's d = 0.45" | проспективное, без контрольной группы | профессиональные футболисты, 18,3 года | 17 | 85–90% 1RM, 2 сессии/нед, 6 недель, в сезоне | присед 1RM, относительная сила, спринт 5/10/20 м | 1RM 125,4 → 149,3 кг; 1,66 → 1,96 кг/кг; 5 м −0,06 с, 20 м −0,04 с (d = 0,31) | нет контроля, малая выборка | A | low | 10.1519/JSC.0000000000001243 / PMID 26473518 |
+| Силовая работа ≥75% 1RM внутри concurrent-программ у элитных спортсменов улучшает силу и мощность; данные по COD предварительные | Wang T, Ng YG, Amri S, Kamalden TF, Gao Z, Yuan Q / 2026 | "HIRT interventions (range: 5-18 weeks) demonstrated significant improvements in maximal strength (e.g., squat and bench press 1RM) and neuromuscular power-related outcomes across the majority of studies. Improvements in sprint speed, sport-specific velocity, and preplanned COD speed were also observed, although evidence for COD performance was limited to a single study." | systematic review (narrative synthesis, 12 studies) | элитные спортсмены разных видов | 12 исследований | нагрузка ≥75% 1RM, 5–18 недель, в составе concurrent | 1RM, мощность, спринт, COD, выносливость | рост силы/мощности в большинстве работ; спринт улучшался; COD — 1 исследование | нет GRADE, малые выборки, нет изолированного эффекта HIRT | B | moderate | 10.7717/peerj.21807 / PMID 42866183 |
+| 2 силовые сессии в неделю в интегральной периодизации дают больше, чем 1: сила, спринт 10/30 м, тяжесть травм | Jimenez-Iglesias J, Castro-Piñero J, Landi-Fernández M, Perez-Bey A, de la Pascua-Roca E, Gonzalo-Skok O / 2025 | "The F2G demonstrated significantly greater improvements than the F1G in the squat (ES: 3.41; P < .01), hip thrust (ES: 4.35; P = .006), 10-m sprint (ES: 1.86; P < .001), and 30-m sprint (ES: 1.25; P < .001), along with a significant reduction in injury severity (ES = 0.89; P < .01)." | randomized, 2 группы, весь сезон | тренированные юные футболисты, 16,6 года | 40 | 1 vs 2 сессии/нед, объём привязан к нагрузке на поле | присед, hip thrust, спринт 10/30 м, CMJ, V-Cut, травмы | ES 0,89–4,35 в пользу 2 сессий | юноши, один клуб, привязка к полевым нагрузкам | B | moderate | 10.1123/ijspp.2024-0518 / PMID 40840554 |
+| Спринт-интервалы вместе с силовой работой не снижают силу, прыжок и спринт; улучшают VO2max | Ferraro-Farro D, Bandeira-Guimarães M, Blanco-Rambo E, Vieira AF, Cadore EL, Benítez-Flores S / 2026 | "Pooled analyses showed no significant differences between sprint interval training combined with resistance training and resistance training alone for lower-body strength (standardized mean difference=0.01; p = 0.94), upper-body strength (standardized mean difference=- 0.06; p = 0.83), jump performance (standardized mean difference=0.11; p = 0.11), or sprint performance (standardized mean difference=- 0.01; p = 0.95). However, sprint interval training combined with resistance training significantly improved maximum oxygen consumption compared with resistance training alone (standardized mean difference=0.78; p = 0.001)." | systematic review + meta-analysis (9 RCT) | здоровые взрослые ≥18 лет | 177 | SIT + RT, ≥6 тренировок за ≥2 недели | сила низа/верха, прыжок, спринт, VO2max | SMD −0,06…0,11 (не значимо); VO2max SMD 0,78 | не футболисты, короткие вмешательства | B | moderate | 10.1055/a-2820-4527 / PMID 41734815 |
+| В командных видах силовая работа до выносливости или разнесение сессий на ≥6 ч снижает интерференцию | Tundidor-Duque R, Pareja-Blanco F, Drozd M, Pereira LA, Loturco I / 2026 | "Performing strength training before endurance training, or separating sessions by at least six hours, appears to minimize neuromuscular fatigue and preserve positive performance adaptations. Conversely, high volumes of endurance training or insufficient recovery periods tend to intensify the interference effects, particularly in speed- and power-related outcomes, which are often more pronounced in top-level athletes." | narrative review (13 экспериментальных работ) | спортсмены командных видов, мужчины и женщины | 13 исследований | порядок сессий; интервал ≥6 ч; объём выносливости | сила, мощность, скорость | порядок «сила → выносливость» и ≥6 ч минимизируют утомление; большие объёмы выносливости усиливают интерференцию | обзор без метаанализа, разнородные протоколы | B | low | 10.5114/jhk/216685 / PMID 41766799 |
+| В 8-недельном блоке порядок «сила → прыжок» и «прыжок → сила» даёт сходный прирост силы, прыжка, спринта и COD | Fu T, Zhang Z, Zhao J, Li F / 2026 | "Both RT-PT and PT-RT training improved lower-body strength, jump, sprint, and change-of-direction performance. Exercise sequence had limited influence on long-term adaptations overall when training volume, relative intensity, and recovery intervals were matched." | RCT | тренированные мужчины | 24 | 2 сессии/нед, 8 недель, 3×3 при 85% 1RM + 4 CMJ | присед 1RM, VJH, RPP, SLJ, 20 м, T-test | все показатели улучшились (p < 0,001); межгрупповых различий по прыжку/спринту/COD нет | малая выборка, мужчины-любители | B | moderate | 10.3389/fphys.2026.1982010 / PMID 43021892 |
+| 3-дневный step taper со снижением длительности на 50% при сохранении интенсивности и частоты улучшает прыжок и повторный спринт у профессионалов | Fessi MS, Elloumi M, Bouzid MA, Ben Brahim M, Moalla W / 2026 | "Following a 4-week mesocycle of progressive training load, players were randomly assigned to a taper group (TG; n = 13), which underwent a three-day step taper with a 50% reduction in training duration while maintaining intensity, and a control group (CG; n = 13), which maintained their routine." ... "the TG improved CMJAS height (large effect; d = 1.5; p < 0.01) and decreased peak and total time during repeated sprints (small effect; d = 0.3; p < 0.05)" | RCT | профессиональные футболисты | 26 | 3-дневный step taper, −50% длительности, интенсивность и частота сохранены | CMJ с махом рук, 5×30 м RSA, SSG | CMJ d = 1,5; RSA d = 0,3; в контроле CMJ снизился (d = 1,0) | одна команда, короткое окно | A | moderate | 10.3389/fspor.2026.1811250 / PMID 42211550 |
+| Taper в командных видах умеренно улучшает мощность, COD, RSA и VO2max; сравнений схем taper мало | Vachon A, Berryman N, Mujika I, Paquet JB, Arvisais D, Bosquet L / 2021 | "There was limited evidence of a moderate taper-induced improvement in repeated sprint ability (Standardized Mean Difference (SMD) (95%IC;I2) = 0.41 (0.26-0.55;0%)) and moderate evidence of a moderate increase in maximal power (SMD (95%IC;I2) = 0.44 (0.32-0.56;15%)), change of direction speed (SMD (95%IC;I2) = 0.38 (0.15-0.60;28%)) and maximal oxygen uptake (SMD (95%IC;I2) = 0.76 (0.43-1.09;37%))." | systematic review + meta-analysis (14 работ) | соревновательные спортсмены командных видов | 14 исследований | taper: снижение интенсивности/объёма/частоты, разные схемы | мощность, COD, RSA, VO2max, полевые тесты | SMD 0,38–0,76 | нет сравнения схем taper между собой; «limited evidence» для RSA | B | moderate | 10.1080/17461391.2020.1736183 / PMID 32172680 |
+| Прекращение силовых тренировок снижает все компоненты силы; величина эффекта зависит от длительности перерыва | Bosquet L, Berryman N, Dupuy O, Mekary S, Arvisais D, Bherer L, Mujika I / 2013 | "Results indicated a detrimental effect of resistance training cessation on all components of muscular performance: [submaximal strength; SMD (95% CI) = -0.62 (-0.80 to -0.45), P < 0.01], [maximal force; SMD (95% CI) = -0.46 (-0.54 to -0.37), P < 0.01], [maximal power; SMD (95% CI) = -0.20 (-0.28 to -0.13), P < 0.01]. A dose-response relationship between the amplitude of SMD and the duration of training cessation was identified." | meta-analysis (103 исследования) | смешанные популяции, включая спортсменов | 103 исследования | полное прекращение силовых тренировок | субмаксимальная сила, максимальная сила, мощность | SMD −0,62; −0,46; −0,20; зависимость «доза–ответ» | смешанные популяции, нет сроков отдельно для скорости | B | moderate | 10.1111/sms.12047 / PMID 23347054 |
+| 14 дней без тренировок у элитных пауэрлифтеров: спринт и RFD падают, структура мышц значимо не меняется | Yilmaz U, Buzdağlı Y, Bilgin S и др. / 2026 | "After detraining, several neuromuscular performance variables demonstrated statistically significant declines, including CMJ reactive strength index, IMTP rate of force development, and sprint performance." ... "changes in muscle thickness and cross-sectional area did not reach statistical significance, although a small increase in muscle echo intensity was observed" | проспективное, pre-post | элитные пауэрлифтеры, мужчины | 20 | 14 дней полного прекращения тренировок | CMJ RSI, IMTP RFD, 20-м спринт, ЭМГ, УЗИ, гормоны | значимое снижение RSI, RFD и спринта; толщина/CSA без значимых изменений | без контроля, 2 недели, пауэрлифтеры | B | low | 10.1519/JSC.0000000000005487 / PMID 42213892 |
+| Для поддержания силы и массы достаточно 1 сессии в неделю по 1 подходу на упражнение при сохранении интенсивности (до 32 недель) | Spiering BA, Mujika I, Sharp MA, Foulis SA / 2021 | "Strength and muscle size (at least in younger populations) can be maintained for up to 32 weeks with as little as 1 session of strength training per week and 1 set per exercise, as long as exercise intensity (relative load) is maintained; whereas, in older populations, maintaining muscle size may require up to 2 sessions per week and 2-3 sets per exercise, while maintaining exercise intensity." | narrative review | общие популяции, молодые и пожилые; спортсмены — без отдельных данных | — | 1 сессия/нед × 1 подход; интенсивность сохранена | сила, мышечная масса | поддержание до 32 недель; у пожилых нужно 2 сессии × 2–3 подхода | обзор, нет данных по атлетам | B | moderate | 10.1519/JSC.0000000000003964 / PMID 33629972 |
+| В верхней части тела (сгибатели локтя) поддержание прежнего объёма так же эффективно, как его увеличение | Moreno EN, Sampson DT, Figueroa EC, Jessee MB, Buckner SL / 2025 | "Prescribing an increased dose of sets relative to baseline did not augment muscular adaptations when compared to a maintenance of BTV, in recreationally trained individuals. Both training conditions were similarly effective in promoting significant increases in muscle thickness and 1RM strength of the elbow flexors." | RCT, рандомизация по рукам (внутри испытуемого) | тренированные взрослые (>6 мес опыта) | 42 | 2 сессии/нед, 12 недель, сгибание рук с гантелью | толщина мышцы, 1RM сгибателей | прирост в обоих режимах, без разницы между ними | верх тела, не атлеты, одно упражнение | B | moderate | 10.1007/s00421-024-05655-4 / PMID 39557664 |
+| Односторонняя эксцентрика даёт высокую вероятность улучшения 30-м спринта, но без значимого превосходства над двусторонней | Wu B, Hu J, Hu S и др. / 2026 | "Regarding sprint performance, only the UET group exhibited a high probability of improvement in the 30-meter sprint time (99.03% probability, g = 0.27, 95% CrI [0.05 – 0.48]), whereas the BET group did not present a similar high-probability trend." ... "neither the UET nor the BET group demonstrated a statistically significant between-group advantage across all tested indicators (posterior probabilities < 97.5%)" | pilot RCT | тренированные юные баскетболисты | 12 | 3 сессии/нед, 7 недель, односторонняя vs двусторонняя эксцентрика | 30-м спринт, прыжки, 1RM | вероятность улучшения спринта 99%, но межгрупповой разницы нет | n = 12, пилот, баскетбол, байесовский анализ | B | low | 10.1186/s13102-026-01691-z / PMID 42063098 |
+
+## 3. Проверка
+
+DOI проверялись скриптом `research/verify_sources.py` (Crossref, резерв OpenAlex):
+`research/doi_checks.csv`. История проверки — в отчёте агенту.
